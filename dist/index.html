@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noite Sem Vacilo</title>
+    <script type="module" crossorigin src="/assets/index-4lG5KCH_.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-O8pjspv7.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game"></canvas>
+
+      <section id="hud" class="hud" aria-label="Status do jogo">
+        <div class="hud-item">
+          <span>Pontuação</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="hud-item">
+          <span>Distância</span>
+          <strong><span id="distance">0</span> m</strong>
+        </div>
+        <div class="hud-item">
+          <span>Saudáveis</span>
+          <strong id="healthy">0</strong>
+        </div>
+        <div class="focus-wrap" aria-label="Barra de energia e foco">
+          <span>Foco</span>
+          <div class="focus-meter">
+            <div id="focusBar" class="focus-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="startScreen" class="screen screen-active">
+        <div class="brand">
+          <span class="kicker">Endless runner pernambucano</span>
+          <h1>Noite Sem Vacilo</h1>
+          <p>Corra pelas ladeiras, pontes e calçadas iluminadas de Olinda e Recife. Desvie das tentações da noite e mantenha o foco até chegar em casa.</p>
+          <button id="startButton" class="primary-button" type="button">Começar corrida</button>
+        </div>
+        <div class="controls">
+          <span>←/→ muda de faixa</span>
+          <span>↑ ou Espaço pula</span>
+          <span>↓ abaixa</span>
+          <span>Toque: deslize na tela</span>
+        </div>
+      </section>
+
+      <section id="gameOverScreen" class="screen">
+        <div class="brand compact">
+          <span class="kicker">Fim de corrida</span>
+          <h2 id="gameOverPhrase">A noite venceu dessa vez.</h2>
+          <p>
+            <strong id="finalScore">0</strong> pontos ·
+            <strong id="finalDistance">0</strong> m ·
+            <strong id="finalHealthy">0</strong> itens saudáveis
+          </p>
+          <button id="restartButton" class="primary-button" type="button">Bora de novo</button>
+        </div>
+      </section>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+  </body>
+</html>
